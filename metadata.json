@@ -1,0 +1,6 @@
+{
+  "name": "Lucien's Journey",
+  "description": "An immersive dark fantasy RPG habit tracker where real-life healthy habits, mindfulness, and studies power Prince Lucien's quest to defeat the Shadow King.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

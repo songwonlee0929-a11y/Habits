@@ -1,0 +1,39 @@
+{
+  "entities": {
+    "Profile": {
+      "title": "Profile",
+      "description": "User profile containing character stats, habits list, shop items, and chat history with the Spirit Oracle",
+      "type": "object",
+      "properties": {
+        "character": {
+          "type": "object",
+          "description": "User Character's current combat attributes, gold, xp, levels, and equipped items"
+        },
+        "habits": {
+          "type": "array",
+          "description": "Array of custom habit-quests created by the user"
+        },
+        "shopItems": {
+          "type": "array",
+          "description": "List of available shop items in their current state"
+        },
+        "spiritMessages": {
+          "type": "array",
+          "description": "AI conversational logs in the Astral Chamber"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO timestamp indicating when the profile state was last synchronized"
+        }
+      },
+      "required": ["character", "habits", "shopItems", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/profiles/{userId}": {
+      "schema": "Profile",
+      "description": "Active user profiles"
+    }
+  }
+}
